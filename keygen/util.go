@@ -54,7 +54,7 @@ func LoadPrivateKey(fileName string) (crypto.Signer, error) {
 		// package supports reading OpenSSH private keys, as
 		// well as OpenSSH public keys where the corresponding
 		// private key is available via ssh-agent.
-		signer, err := key.ParsePrivateKey(string(data))
+		signer, _, err := key.ParsePrivateKey(string(data))
 		if err != nil {
 			return nil, err
 		}
