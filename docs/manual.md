@@ -1,3 +1,5 @@
+**Note:** stmgr is end of life starting January 2027.
+
 # stmgr manual
 
 stmgr is a tool to create, sign and manage System Transparency boot

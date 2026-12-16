@@ -1,3 +1,5 @@
+**Note:** stmgr is end of life starting January 2027.
+
 # ST manager
 
 ST manager can be used to create and sign [OS Packages][] and more to

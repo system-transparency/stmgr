@@ -1,5 +1,10 @@
 NEWS for stmgr v0.7.x
 
+    Please note that stmgr is end of life starting January 2027.  In other
+    words, this is the project's final component release of stmgr.  Read more
+    about this in the System Transaprency project's roadmap for the end of 2026:
+    https://git.glasklar.is/system-transparency/project/documentation/-/blob/main/archive/2026-10-12-roadmap.md
+
     Incompatible changes:
 
     * This version requires go version 1.27 or later when building.

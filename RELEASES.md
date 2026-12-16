@@ -1,3 +1,5 @@
+**Note:** stmgr is end of life starting January 2027.
+
 # Releases of stmgr
 
 ## What is being released?
